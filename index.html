@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vivek Murthy S R | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== LANDING PAGE ========== -->
+  <div class="landing" id="landing">
+    <canvas id="landing-canvas"></canvas>
+    <div class="landing-overlay"></div>
+    <div class="landing-content">
+      <div class="landing-photo-ring" id="landing-photo">
+        <img src="profile.jpg" alt="Vivek Murthy S R" class="landing-photo">
+        <div class="ring-glow"></div>
+      </div>
+      <div class="landing-hello" id="landing-hello">// WELCOME TO MY WORLD</div>
+      <h1 class="landing-name" id="landing-name">
+        <span class="letter-wrap">V</span><span class="letter-wrap">I</span><span class="letter-wrap">V</span><span class="letter-wrap">E</span><span class="letter-wrap">K</span>
+        <br>
+        <span class="letter-wrap">M</span><span class="letter-wrap">U</span><span class="letter-wrap">R</span><span class="letter-wrap">T</span><span class="letter-wrap">H</span><span class="letter-wrap">Y</span>
+        <span class="landing-sr">S R</span>
+      </h1>
+      <div class="landing-tagline" id="landing-tagline">
+        <span class="tag-item">⚡ IoT</span>
+        <span class="tag-item">🤖 Robotics</span>
+        <span class="tag-item">🧠 AI</span>
+        <span class="tag-item">🚁 Drones</span>
+      </div>
+      <button class="landing-btn" id="landing-btn">
+        <span class="landing-btn-text">Explore Portfolio</span>
+        <svg class="landing-btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </button>
+      <div class="landing-counter" id="landing-counter">
+        <div class="counter-item"><span class="counter-num" data-target="6">0</span><span class="counter-label">Projects</span></div>
+        <div class="counter-item"><span class="counter-num" data-target="10">0</span><span class="counter-label">Certifications</span></div>
+        <div class="counter-item"><span class="counter-num" data-target="950">0</span><span class="counter-label">Students Mentored</span></div>
+      </div>
+    </div>
+    <div class="landing-scroll-hint" id="scroll-hint">
+      <div class="mouse"><div class="mouse-wheel"></div></div>
+      <span>Scroll to Enter</span>
+    </div>
+  </div>
+
+  <!-- ========== MAIN PORTFOLIO ========== -->
+  <div class="portfolio" id="portfolio">
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo">&lt;Vivek /&gt;</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon sun">☀️</span>
+          <span class="theme-icon moon">🌙</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <p class="hero-greeting animate-slide-up">Hello, I'm</p>
+        <h1 class="hero-name animate-slide-up delay-1">Vivek Murthy S R</h1>
+        <div class="hero-typing-wrapper animate-slide-up delay-2">
+          <span class="hero-typing-label">I'm a </span>
+          <span class="typing-text" id="typing-text"></span>
+          <span class="typing-cursor">|</span>
+        </div>
+        <p class="hero-description animate-slide-up delay-3">
+          Building smart systems with IoT, Robotics, Drones &amp; AI to solve real-world problems.
+        </p>
+        <div class="hero-buttons animate-slide-up delay-4">
+          <a href="#projects" class="btn btn-primary"><span class="btn-icon">🚀</span> View My Work</a>
+          <a href="#contact" class="btn btn-glass"><span class="btn-icon">💬</span> Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-image">
+            <div class="about-image-wrapper">
+              <img src="profile.jpg" alt="Vivek Murthy S R" class="about-photo">
+            </div>
+          </div>
+          <div class="about-text">
+            <p>
+              I am <strong>Vivek Murthy S.R</strong>, Graduated B.E. in Information Science and Engineering
+              at Sambhram Institute of Technology. I am a keen and enthusiastic learner currently exploring
+              various tech stacks and attending several events to expand my knowledge.
+            </p>
+            <p>
+              I have a strong interest in <strong>Artificial Intelligence, IoT, Robotics, Drones</strong> and
+              <strong>Smart Agriculture Technologies</strong>. Experienced in developing intelligent systems
+              integrating AI, drones, robotics, and web platforms for real-world applications.
+            </p>
+            <p>
+              I am the Founder &amp; CEO of a technology-driven initiative where I lead projects in smart
+              agriculture, automation, and drone technology. My major project, <strong>Agrisense</strong>,
+              enhances agricultural efficiency using AI, drones, ground robots, and IoT-based monitoring.
+            </p>
+            <div class="about-stats">
+              <div class="stat glass-card"><span class="stat-number">6+</span><span class="stat-label">Projects Built</span></div>
+              <div class="stat glass-card"><span class="stat-number">5+</span><span class="stat-label">Certifications</span></div>
+              <div class="stat glass-card"><span class="stat-number">50+</span><span class="stat-label">Students Mentored</span></div>
+            </div>
+            <a href="resume.pdf" class="btn btn-primary" download="Vivek_Murthy_SR_Resume.pdf">
+              <span class="btn-icon">📄</span> Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="education-grid">
+          <div class="edu-card glass-card">
+            <span class="edu-icon">🎓</span>
+            <h3>B.E. Information Science &amp; Engineering</h3>
+            <p class="edu-place">Sambhram Institute of Technology (VTU)</p>
+            <p class="edu-score">CGPA: 7.1</p>
+          </div>
+          <div class="edu-card glass-card">
+            <span class="edu-icon">📚</span>
+            <h3>Pre-University (PUC)</h3>
+            <p class="edu-place">Hoysala PU College</p>
+            <p class="edu-score">79%</p>
+          </div>
+          <div class="edu-card glass-card">
+            <span class="edu-icon">🏫</span>
+            <h3>High School (State Board)</h3>
+            <p class="edu-place">Thomas Memorial English High School</p>
+            <p class="edu-score">84%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills &amp; Expertise</h2>
+        <div class="skills-grid">
+          <div class="skill-category glass-card">
+            <div class="skill-icon">💻</div>
+            <h3 class="skill-category-title">Programming</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">C</span><span class="skill-tag">C++</span>
+              <span class="skill-tag">Python</span><span class="skill-tag">Java</span>
+            </div>
+          </div>
+          <div class="skill-category glass-card">
+            <div class="skill-icon">🌐</div>
+            <h3 class="skill-category-title">Web Development</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span><span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span><span class="skill-tag">React.js</span>
+              <span class="skill-tag">Node.js</span><span class="skill-tag">Express.js</span>
+              <span class="skill-tag">Bootstrap</span><span class="skill-tag">Django</span>
+              <span class="skill-tag">Flask</span>
+            </div>
+          </div>
+          <div class="skill-category glass-card">
+            <div class="skill-icon">🗄️</div>
+            <h3 class="skill-category-title">Database</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">SQL</span><span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">MySQL</span><span class="skill-tag">phpMyAdmin</span>
+              <span class="skill-tag">PHP</span>
+            </div>
+          </div>
+          <div class="skill-category glass-card">
+            <div class="skill-icon">📡</div>
+            <h3 class="skill-category-title">Technologies</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">IoT</span><span class="skill-tag">Robotics</span>
+              <span class="skill-tag">Drone Technology</span><span class="skill-tag">Embedded Systems</span>
+              <span class="skill-tag">AI / ML</span>
+            </div>
+          </div>
+          <div class="skill-category glass-card">
+            <div class="skill-icon">🛠️</div>
+            <h3 class="skill-category-title">Platforms &amp; Tools</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span><span class="skill-tag">VS Code</span>
+              <span class="skill-tag">AWS</span><span class="skill-tag">Arduino IDE</span>
+              <span class="skill-tag">Power BI</span><span class="skill-tag">Anaconda</span>
+              <span class="skill-tag">Google Colab</span><span class="skill-tag">Tinker CAD</span>
+              <span class="skill-tag">Cirkit Designer</span><span class="skill-tag">Figma</span>
+            </div>
+          </div>
+          <div class="skill-category glass-card">
+            <div class="skill-icon">📊</div>
+            <h3 class="skill-category-title">Documentation</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Word</span><span class="skill-tag">Excel</span>
+              <span class="skill-tag">Overleaf</span><span class="skill-tag">PowerPoint</span>
+              <span class="skill-tag">Canva</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <div class="cert-grid">
+          <div class="cert-card glass-card"><span class="cert-icon">📊</span><h4>Data Visualization with Power BI</h4><p>Vtricks Technology</p></div>
+          <div class="cert-card glass-card"><span class="cert-icon">🤖</span><h4>Robotic Process Automation</h4><p>Vtricks Technology</p></div>
+          <div class="cert-card glass-card"><span class="cert-icon">🚁</span><h4>Drones and Robotics</h4><p>Notarc</p></div>
+          <div class="cert-card glass-card"><span class="cert-icon">☁️</span><h4>DevOps and AWS</h4><p>Vtricks Technology</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card glass-card">
+            <div class="project-image"><div class="project-image-placeholder"><span class="project-emoji">🌾</span><span>Agrisense</span></div></div>
+            <div class="project-info">
+              <h3 class="project-title">Agrisense – AI Smart Agriculture</h3>
+              <p class="project-description">Intelligent agriculture system integrating AI, Drone Technology, Ground Robots, and Web Platform. Features automated pesticide spraying drone, Agri Bot, and AI web platform with crop/fertilizer recommendation and disease prediction.</p>
+              <div class="project-tags"><span>Python</span><span>ML</span><span>IoT</span><span>Drones</span><span>Web Dev</span></div>
+            </div>
+          </article>
+          <article class="project-card glass-card">
+            <div class="project-image"><div class="project-image-placeholder"><span class="project-emoji">🤟</span><span>Sign Language</span></div></div>
+            <div class="project-info">
+              <h3 class="project-title">Indian Sign Language Recognition</h3>
+              <p class="project-description">ML-based system using CNN with Django frontend. Supports image upload and live video for real-time gesture detection with high accuracy.</p>
+              <div class="project-tags"><span>Python</span><span>CNN</span><span>Django</span><span>Deep Learning</span></div>
+            </div>
+          </article>
+          <article class="project-card glass-card">
+            <div class="project-image"><div class="project-image-placeholder"><span class="project-emoji">🔒</span><span>UPI Fraud</span></div></div>
+            <div class="project-info">
+              <h3 class="project-title">UPI Fraud Detection</h3>
+              <p class="project-description">Identifies and prevents suspicious UPI transactions using rule-based checks, ML models, and real-time monitoring against phishing and unauthorized access.</p>
+              <div class="project-tags"><span>Python</span><span>ML</span><span>Real-time</span><span>Security</span></div>
+            </div>
+          </article>
+          <article class="project-card glass-card">
+            <div class="project-image"><div class="project-image-placeholder"><span class="project-emoji">🗑️</span><span>Trash Robot</span></div></div>
+            <div class="project-info">
+              <h3 class="project-title">Smart Trash Collector Robot</h3>
+              <p class="project-description">Automated waste detection, collection, and disposal system using robotics, sensors, AI, and IoT for homes, offices, and public spaces.</p>
+              <div class="project-tags"><span>Robotics</span><span>IoT</span><span>Sensors</span><span>AI</span></div>
+            </div>
+          </article>
+          <article class="project-card glass-card">
+            <div class="project-image"><div class="project-image-placeholder"><span class="project-emoji">🏥</span><span>Doctor Appointment</span></div></div>
+            <div class="project-info">
+              <h3 class="project-title">Doctor Appointment System</h3>
+              <p class="project-description">Software for patients to book appointments and hospitals to manage schedules, patient records, and billing efficiently.</p>
+              <div class="project-tags"><span>Web Dev</span><span>Database</span><span>Full Stack</span></div>
+            </div>
+          </article>
+          <article class="project-card glass-card">
+            <div class="project-image"><div class="project-image-placeholder"><span class="project-emoji">🦁</span><span>Zoo Management</span></div></div>
+            <div class="project-info">
+              <h3 class="project-title">Zoo Management System</h3>
+              <p class="project-description">Manages zoo activities — animal records, staff, ticketing, feeding schedules, health monitoring, and visitor management.</p>
+              <div class="project-tags"><span>Database</span><span>Web Dev</span><span>Full Stack</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item"><div class="timeline-dot"></div>
+            <div class="timeline-content glass-card"><span class="timeline-date">Present</span><h3 class="timeline-title">Founder &amp; CEO</h3><p class="timeline-company">Tech Initiative / Startup</p><p class="timeline-description">Founded and lead Vayodha Technologies, a technology startup focused on Robotics, Artificial Intelligence, IoT, Drone Technology, and innovative product development. Drive the company's vision, research, and business strategy while leading the design and development of smart technology solutions for real-world challenges. Conduct STEM workshops, mentor students and innovators, and collaborate with educational institutions and industry partners to foster innovation and entrepreneurship.</p></div>
+          </div>
+          <div class="timeline-item"><div class="timeline-dot"></div>
+            <div class="timeline-content glass-card"><span class="timeline-date">Ongoing</span><h3 class="timeline-title">STEMx Innovation Pvt.Ltd</h3><p class="timeline-company">AI &amp; STEM ENGINEER</p><p class="timeline-description">Currently working as an AI & STEM Engineer, delivering hands-on learning experiences in Artificial Intelligence, Robotics, IoT, Electronics, and Design Thinking for students across multiple grade levels. Design and conduct interactive STEM sessions using Arduino, sensors, and embedded systems while mentoring students in project-based learning and innovation. Develop engaging curricula, build practical prototypes, and inspire students to solve real-world problems through technology.</p></div>
+          </div>
+          <div class="timeline-item"><div class="timeline-dot"></div>
+            <div class="timeline-content glass-card"><span class="timeline-date">SEP 2025 - MAY 2026</span><h3 class="timeline-title">Protobots Pvt Ltd</h3><p class="timeline-company">R&D LEAD &amp; SOFTWARE ENGINEER</p><p class="timeline-description">Worked as an R&D Lead and Software Developer, contributing to the design and development of Robotics, IoT, and AI-based solutions. Developed embedded software and hardware-integrated applications using Python, Arduino, ESP32, and Raspberry Pi. Led the research, prototyping, testing, and deployment of innovative products while collaborating with cross-functional teams to deliver reliable and scalable technology solutions for real-world applications.</p></div>
+          </div>
+          <div class="timeline-item"><div class="timeline-dot"></div>
+            <div class="timeline-content glass-card"><span class="timeline-date">MARCH 2024 - SEP 2025</span><h3 class="timeline-title">NOTARC</h3><p class="timeline-company">PROGRAM MENTOR &amp; SOFTWARE DEVELOPER</p><p class="timeline-description">Worked as a Program Mentor and Software Developer, primarily focusing on drone technology and autonomous systems. Mentored students in drone design, programming, and flight control while developing software using C++, Arduino IDE, Python, ESP32, and Raspberry Pi. Contributed to the development, testing, and optimization of drone-based solutions, supporting real-world projects and hands-on technical training.</p></div>
+            </div>
+          <div class="timeline-item"><div class="timeline-dot"></div>
+            <div class="timeline-content glass-card"><span class="timeline-date">Volunteer</span><h3 class="timeline-title">One Voice NGO Organization</h3><p class="timeline-company">Community Service</p><p class="timeline-description">Active volunteer contributing to community initiatives and social causes.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <h2 class="section-title">Achievements</h2>
+        <div class="achievements-grid">
+          <div class="achievement-card glass-card"><span class="achievement-icon">🏆</span><div><h4>First Prize – YUKTHI-2K26</h4><p>National Level Technical Fest (VTU) — Paper on WebGL 2.0 vs WebGPU &amp; Agrisense AI Agriculture System</p></div></div>
+          <div class="achievement-card glass-card"><span class="achievement-icon">🥇</span><div><h4>1st Prize – VTU State Level Quiz</h4><p>Won first place in the state level VTU Quiz competition</p></div></div>
+          <div class="achievement-card glass-card"><span class="achievement-icon">🎭</span><div><h4>VTU Youth Festival INTERACT-2025</h4><p>Participated in VTU 24th State Level Youth Festival</p></div></div>
+          <div class="achievement-card glass-card"><span class="achievement-icon">🏅</span><div><h4>Pratibha Puraskara (2022)</h4><p>Recognized for academic and extracurricular excellence</p></div></div>
+          <div class="achievement-card glass-card"><span class="achievement-icon">💃</span><div><h4>State Level Dance Winner (2016)</h4><p>Won state level cultural competition in dance</p></div></div>
+          <div class="achievement-card glass-card"><span class="achievement-icon">🎖️</span><div><h4>Certificate of Excellence (2019)</h4><p>Dance, Yoga, Cricket, and Mono-Acting</p></div></div>
+          <div class="achievement-card glass-card"><span class="achievement-icon">🥇</span><div><h4>1st Prize in NAVITANTRIKS–2026 Technical Exhibition</h4><p>NAVITANTRIKS–2026 Technical Exhibition, conducted by MGIRED and won the First Prize, along with a cash prize of Rs 10,000, and a shiny trophy.</p></div></div>
+          <div class="achievement-card glass-card"><span class="achievement-icon">🥇</span><div><h4>1st Prize in Project Presentation (ISE) – SAIT</h4><p>Project Presentation (ISE) – SAIT, organized by the Department of Information Science and Engineering and won the First Prize, along with a cash prize of Rs 1000, and certificates.</p></div></div>
+          <div class="achievement-card glass-card"><span class="achievement-icon">🎖️</span><div><h4>The National-Level Technical Symposium TESLA 2K25</h4><p>The National-Level Technical Symposium TESLA 2K25 conducted by RRCE, Idea Selected for Incubation </p></div></div>
+          <div class="achievement-card glass-card"><span class="achievement-icon">🎖️</span><div><h4>KGS 2 State-Level Exhibition and Student Innovation Model Competition at KSRSAC</h4><p>participating in the KGS 2 State-Level Exhibition and Student Innovation Model Competition on “Technologies for Managing Planet Earth” (Remote Sensing, Drones, GPS, GIS, and GeoAI), to be held at KSRSAC, Bengaluru. Out of 143 concept notes received from engineering institutions across the State, approximately 50 promising concepts have been shortlisted for model display and final evaluation, reflecting a highly competitive selection process and Top 5 amoung that Project</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section class="section section-alt" id="hobbies">
+      <div class="container">
+        <h2 class="section-title">Hobbies &amp; Interests</h2>
+        <div class="hobbies-grid">
+          <div class="hobby-item glass-card"><span>🎵</span> Music</div>
+          <div class="hobby-item glass-card"><span>✈️</span> Travelling</div>
+          <div class="hobby-item glass-card"><span>💃</span> Dancing</div>
+          <div class="hobby-item glass-card"><span>🏊</span> Swimming</div>
+          <div class="hobby-item glass-card"><span>🎨</span> Craft &amp; Drawing</div>
+          <div class="hobby-item glass-card"><span>✍️</span> Writing Poetry</div>
+          <div class="hobby-item glass-card"><span>👨‍🏫</span> Teaching</div>
+          <div class="hobby-item glass-card"><span>👨‍🏫</span> Mentorin</div>
+        </div>
+        <div class="languages-section">
+          <h3>Languages</h3>
+          <div class="hobbies-grid">
+            <div class="hobby-item glass-card"><span>🗣️</span> Kannada</div>
+            <div class="hobby-item glass-card"><span>🗣️</span> English</div>
+            <div class="hobby-item glass-card"><span>🗣️</span> Hindi</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+        <div class="contact-grid">
+          <form class="contact-form glass-card" id="contact-form">
+            <div class="form-group"><label for="name">Name</label><input type="text" id="name" name="name" placeholder="Your name" required></div>
+            <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="your@email.com" required></div>
+            <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="What's this about?"></div>
+            <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea></div>
+            <button type="submit" class="btn btn-primary btn-full"><span class="btn-icon">✉️</span> Send Message</button>
+          </form>
+          <div class="contact-info">
+            <div class="contact-item glass-card"><span class="contact-icon">📧</span><div><h4>Email</h4><a href="mailto:modivivek02@gmail.com">modivivek02@gmail.com</a></div></div>
+            <div class="contact-item glass-card"><span class="contact-icon">📱</span><div><h4>Phone</h4><a href="tel:+919008732734">+91 9008732734</a></div></div>
+            <div class="contact-item glass-card"><span class="contact-icon">📍</span><div><h4>Location</h4><p>India</p></div></div>
+            <div class="contact-item glass-card"><span class="contact-icon">💼</span><div><h4>Open To</h4><p>Collaborations &amp; Projects</p></div></div>
+            <div class="contact-socials">
+              <a href="https://linkedin.com/in/vivek-murthy-s-r-391836269" target="_blank" class="social-link glass-card">LinkedIn</a>
+              <a href="https://github.com/vivekmurthy2003/" class="social-link glass-card">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container"><p>Designed &amp; Built by <strong>Vivek Murthy S R</strong> &copy; 2026</p></div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
